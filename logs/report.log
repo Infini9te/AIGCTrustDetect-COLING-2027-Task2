@@ -1,0 +1,31 @@
+         language   method  sources  unique_F1  balanced_F1  false_AI  missed_AI  all_six_correct
+    Ancient Greek selected      183   1.000000     1.000000         0          0         1.000000
+           Arabic selected      199   0.985104     0.990955         2          8         0.949749
+Classical Chinese selected      200   0.980302     0.975490         9          4         0.945000
+            Latin selected      175   0.998290     0.999429         0          1         0.994286
+           Pooled selected      757   0.990499     0.991017        11         13         0.970938
+language        method  sources  unique_F1  balanced_F1  false_AI  missed_AI  all_six_correct
+  Pooled       raw SVM      757    0.97267      0.96616        47         21          0.91149
+  Pooled   raw ranking      757    0.93072      0.92110       106         65          0.79260
+  Pooled      raw odds      757    0.85301      0.82256       243         99          0.58653
+  Pooled     clean SVM      757    0.94859      0.93561        90         36          0.83884
+  Pooled clean ranking      757    0.88148      0.86746       176        113          0.66711
+  Pooled    clean odds      757    0.85425      0.81153       265         62          0.59445
+  Pooled  style linear      757    0.94481      0.96341        33        112          0.83884
+  Pooled   extra trees      757    0.94946      0.93694        88         36          0.84676
+  Pooled      boosting      757    0.95100      0.95598        52         73          0.85997
+  Pooled    point loss      757    0.94976      0.92929       103         18          0.84412
+  Pooled     mean pair      757    0.94932      0.92862       104         18          0.84280
+  Pooled     hard pair      757    0.94926      0.92808       105         17          0.84148
+  Pooled         shape      757    0.95773      0.96353        42         66          0.87583
+  Pooled      unmarked      757    0.97182      0.97781        24         48          0.91281
+  Pooled         edges      757    0.95566      0.96022        47         66          0.85865
+  Pooled         equal      757    0.97462      0.96682        47         16          0.92074
+  Pooled    mean blend      757    0.98740      0.99049        10         22          0.96169
+  Pooled    tail blend      757    0.98817      0.99075        10         20          0.96433
+  Pooled          dual      757    0.98779      0.99062        10         21          0.96301
+  Pooled        shrink      757    0.98855      0.99036        11         18          0.96433
+  Pooled      selected      757    0.99050      0.99102        11         13          0.97094
+        unique  delta_vs_raw  balanced  balanced_delta_vs_raw
+low   0.986195      0.011310  0.986393               0.016788
+high  0.994086      0.024069  0.995112               0.033068
