@@ -1,0 +1,25 @@
+language,stress,F1
+Ancient Greek,variant occurrence 1,1.0
+Ancient Greek,variant occurrence 2,1.0
+Ancient Greek,variant occurrence 3,1.0
+Ancient Greek,variant occurrence 4,1.0
+Ancient Greek,variant occurrence 5,1.0
+Ancient Greek,closest length,1.0
+Arabic,variant occurrence 1,0.9949747474747475
+Arabic,variant occurrence 2,0.9949747474747475
+Arabic,variant occurrence 3,0.9874371066204555
+Arabic,variant occurrence 4,0.9949747474747475
+Arabic,variant occurrence 5,0.982411060955207
+Arabic,closest length,0.9874371066204555
+Classical Chinese,variant occurrence 1,0.9749899959983994
+Classical Chinese,variant occurrence 2,0.9774886036055753
+Classical Chinese,variant occurrence 3,0.9774886036055753
+Classical Chinese,variant occurrence 4,0.9774886036055753
+Classical Chinese,variant occurrence 5,0.9699932484809082
+Classical Chinese,closest length,0.9749899959983994
+Latin,variant occurrence 1,1.0
+Latin,variant occurrence 2,1.0
+Latin,variant occurrence 3,1.0
+Latin,variant occurrence 4,1.0
+Latin,variant occurrence 5,0.9971428338190516
+Latin,closest length,1.0

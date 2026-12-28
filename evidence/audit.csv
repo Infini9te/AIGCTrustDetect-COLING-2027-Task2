@@ -1,0 +1,9 @@
+language,partition,sources,router_errors,median_H_length,median_G_length
+Ancient Greek,development,817,0,668.0,696.0
+Ancient Greek,holdout,183,0,684.0,721.0
+Arabic,development,801,0,622.0,601.0
+Arabic,holdout,199,0,622.0,594.0
+Classical Chinese,development,800,0,506.0,490.0
+Classical Chinese,holdout,200,0,495.5,491.0
+Latin,development,825,0,1044.0,1105.0
+Latin,holdout,175,0,1040.0,1113.0
