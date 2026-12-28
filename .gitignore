@@ -1,0 +1,9 @@
+2_train*.json
+2_test*.json
+.venv/
+__pycache__/
+*.pyc
+/regenerated/
+/*.joblib
+/*.npy
+/*.log
