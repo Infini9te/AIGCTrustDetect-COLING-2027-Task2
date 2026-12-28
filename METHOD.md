@@ -1,4 +1,29 @@
-# Technical overview
+# Family-aware learning and robust threshold selection
+
+The training unit is a source family. The inference unit is a single passage. This distinction permits paired training without requiring a reference passage at prediction time.
+
+## What the objective controls
+
+**Within a family.** In [robust.py](robust.py), let $d_j$ be the soft margin violation for rewrite $j$. For temperature $\tau=0.18$, the smooth maximum and its derivative are
+
+$$
+D_\tau=\tau\log\left(\frac{1}{5}\sum_{j=1}^5 e^{d_j/\tau}\right),\qquad
+\frac{\partial D_\tau}{\partial d_j}=\frac{e^{d_j/\tau}}{\sum_i e^{d_i/\tau}}.
+$$
+
+The derivative increases with the violation. A rewrite scored too close to its human source therefore receives a larger share of the pairwise gradient. The bounds $\max_j d_j-\tau\log 5\le D_\tau\le\max_j d_j$ follow by bounding the exponential sum between its largest term and five times that term.
+
+**Across development conditions.** For a candidate $c$ and threshold $u$, let $M_{kr}$ denote hard macro-F1 in block $k$ at generated-to-human ratio $r$. The [selection script](select_model.py) maximizes
+
+$$
+J(c,u)=0.7\,\overline M+0.3\min_{k,r}M_{kr}-0.1(u-0.5)^2.
+$$
+
+Equivalently, the rule subtracts 30% of the gap between mean and worst-case performance from the mean, then applies a small threshold penalty. The eight conditions reuse the same four folds with two weightings. They are dependent diagnostics. The weights are learned on these development scores, so the selected development objective is optimistic as an estimate of generalization.
+
+**What the ablation supports.** [ablate.py](ablate.py) refits the tail ensemble after dropping score groups and evaluates at a fixed 0.50 threshold. Removing structural scores reduced macro-F1 in all four languages, by 0.00327 to 0.00847. Removing the two custom pair scores left the recorded macro-F1 unchanged. The comparison applies to this refitted tail ensemble. It cannot attribute the full selected system's improvement to the pairwise term.
+
+[Back to results and reproduction](README.md)
 
 ## Data and evaluation design
 
