@@ -1,7 +1,7 @@
 # AIGCTrustDetect at COLING 2027 | Shared Task 2
 
 **Multilingual detection of LLM-generated archaic text**  
-Technical materials for organizer verification. Keep this repository private. The raw datasets are excluded. Only load trusted checkpoints. The detector uses no external API, pretrained weights, online retrieval or additional corpus. No inference API logs apply.
+Technical materials for organizer verification. Use the official data only for participation in Shared Task 2. The raw datasets are excluded. Only load trusted checkpoints. The detector uses no external API, pretrained weights, online retrieval or additional corpus. No inference API logs apply.
 
 ## Reproduce the results
 
